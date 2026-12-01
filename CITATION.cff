@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this handbook, please cite it as below."
+title: "Practical Handbook of Veterinary Epidemiology: A Hands-on Guide for Veterinary Students"
+version: "1.0.0"
+license: CC-BY-4.0
+abstract: "A free, practical workbook of sixteen laboratory sessions in veterinary epidemiology for undergraduate veterinary students and educators, particularly in low- and middle-income countries."
+authors:
+  - family-names: Abbas
+    given-names: Tariq
+    affiliation: "Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan"
+  - family-names: Rizwaan
+    given-names: Arif
+    affiliation: "Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan"
+keywords:
+  - veterinary epidemiology
+  - veterinary education
+  - laboratory manual
+  - One Health
+  - open educational resource
+preferred-citation:
+  type: book
+  title: "Practical Handbook of Veterinary Epidemiology: A Hands-on Guide for Veterinary Students"
+  authors:
+    - family-names: Abbas
+      given-names: Tariq
+    - family-names: Rizwaan
+      given-names: Arif
+  year: 2026
+  edition: "1.0"

@@ -2,27 +2,13 @@
   "title": "Practical Handbook of Veterinary Epidemiology: A Hands-on Guide for Veterinary Students",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>A free, practical workbook of sixteen laboratory sessions in veterinary epidemiology for undergraduate veterinary students and educators, written particularly for low- and middle-income countries. Topics: evidence-based veterinary medicine, literature searching and reference management, specimen collection and despatch, standardisation, outbreak investigation and digital field data collection, GIS, the epidemiological triad and disease control, sampling and sample size, One Health (antimicrobial resistance and rabies), reference intervals and diagnostic test evaluation, retrospective clinical case analysis, surveillance and reporting systems, herd vital statistics, factorial experiments with Python, and outbreak preparedness. Designed for greyscale photocopying; all teaching datasets are synthetic.</p>",
-  "creators": [
-    {
-      "name": "Abbas, Tariq",
-      "affiliation": "Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan"
-    },
-    {
-      "name": "Rizwaan, Arif",
-      "affiliation": "Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan"
-    }
-  ],
-  "access_right": "open",
-  "license": "cc-by-4.0",
+  "version": "1.0",
   "language": "eng",
-  "version": "1.0.0",
-  "keywords": [
-    "veterinary epidemiology",
-    "veterinary education",
-    "laboratory manual",
-    "One Health",
-    "open educational resource",
-    "low- and middle-income countries"
-  ]
+  "license": "cc-by-4.0",
+  "description": "A practical handbook of sixteen laboratory sessions in veterinary epidemiology for veterinary students, with synthetic datasets, Python code for Google Colab and a complete answer key. Prepared at Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan. Not an official publication of the university.",
+  "creators": [
+    {"name": "Abbas, Tariq", "affiliation": "Department of Epidemiology and Public Health, Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan"},
+    {"name": "Rizwan, Muhammad Arif", "affiliation": "Department of Epidemiology and Public Health, Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan"}
+  ],
+  "keywords": ["veterinary epidemiology", "laboratory manual", "outbreak investigation", "surveillance", "One Health", "open educational resource"]
 }

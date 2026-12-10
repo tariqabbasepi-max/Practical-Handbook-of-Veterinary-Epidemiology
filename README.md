@@ -1,43 +1,43 @@
 # Practical Handbook of Veterinary Epidemiology
 
-**A Hands-on Guide for Veterinary Students** — *Sixteen Laboratory Sessions and Applied Learning Activities*
+*A Hands-on Guide for Veterinary Students*: sixteen laboratory sessions and applied learning activities.
 
-Dr. Tariq Abbas and Dr. Arif Rizwaan · Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan
+**Authors:** Dr. Tariq Abbas and Dr. Muhammad Arif Rizwan, Department of Epidemiology and Public Health, Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur, Pakistan.
+**Version:** 1.0 (2026)
+**DOI:** [10.5281/zenodo.24833994](https://doi.org/10.5281/zenodo.24833994) · Zenodo record: <https://zenodo.org/records/24833994>
 
-Version 1.0 (2026) · Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · DOI: *will be added after the first Zenodo release*
+The authors' affiliation is given for identification. This is not an official publication of the university and has not been externally peer reviewed.
 
-A free, practical workbook of sixteen laboratory sessions for undergraduate veterinary students and their teachers, written particularly for low- and middle-income countries. It is designed for greyscale photocopying (45 A4 pages), and each lab starts on a new page so that it can be copied as a handout. Each session can be run with a worksheet and a calculator and, where needed, free software. All teaching datasets are synthetic.
+## Contents of the repository
 
-| Part | Sessions |
+| File | Contents |
 |---|---|
-| I. Foundations and evidence | 1 Evidence-based veterinary medicine · 2 Literature searching · 3 Reference management with Zotero |
-| II. Field and population epidemiology | 4 Specimens · 5 Standardisation · 6 Outbreak investigation and KoboCollect · 7 GIS · 8 Epidemiological triad and disease control · 9 Sampling and sample size |
-| III. Applied health and surveillance | 10 One Health: AMR and rabies · 11 Reference intervals, screening tests and ROC curves · 12 Retrospective clinical cases · 13 Surveillance and reporting · 14 Herd vital statistics |
-| IV. Research and preparedness | 15 Factorial experiments with Python · 16 Outbreak and pandemic preparedness |
+| `Practical_Handbook_of_Veterinary_Epidemiology_v1.0.pdf` | Print-ready greyscale PDF (A4, 71 pages) |
+| `Practical_Handbook_of_Veterinary_Epidemiology_v1.0.docx` | Editable Word version |
+| `veterinary-epidemiology-handbook-repo.zip` | Teaching materials: synthetic datasets for Labs 5, 6, 9, 11 and 15 (`data/`); spreadsheet templates for Labs 6 and 11 and a sample KoboToolbox form (`templates/`); the Lab 15 Google Colab notebook (`notebooks/`); Python scripts, including `verify_answers.py`, which recomputes every number in the answer key (`scripts/`); publishing notes (`docs/`) |
+| `CITATION.cff`, `.zenodo.json` | Citation and archiving metadata |
+| `LICENSE`, `LICENSE-CODE` | Licences (see below) |
 
-Appendices: alignment with WOAH Day 1 competencies; specimen reference; instructor answer keys.
+All datasets, case histories and farm scenarios are synthetic teaching examples.
 
-## Download
+## Software
 
-| File | Use |
-|---|---|
-| `Practical_Handbook_of_Veterinary_Epidemiology.pdf` | Read and print (greyscale, A4) |
-| `Practical_Handbook_of_Veterinary_Epidemiology.odt` | Edit and adapt (LibreOffice Writer) |
-| `assets/` | Figures (PNG) and the scripts that draw them |
-| `supplementary/` | Instructor check file for Lab 15 and scripts that recompute the worked examples and answer keys |
+Everything used in the handbook is free: PubMed, Google Scholar, Zotero, LibreOffice (or Microsoft Excel), KoboToolbox and KoboCollect, QGIS with the QuickOSM plug-in, Google Colab (or Python with Jupyter), and Win Episcope 2.0 or the free online alternatives named in Labs 9 and 11.
 
-To edit, open the `.odt` file in the free [LibreOffice Writer](https://www.libreoffice.org/). After editing, choose **Tools → Update → Update All** to refresh the contents page and the table and figure numbers, then **File → Export as PDF**. Fonts used: Liberation Serif, Sans and Mono (installed with LibreOffice).
-
-## How to cite
-
-Abbas T, Rizwaan A. *Practical Handbook of Veterinary Epidemiology: A Hands-on Guide for Veterinary Students*. Version 1.0. 2026. DOI to be added after the first release.
-
-GitHub's **Cite this repository** button uses `CITATION.cff`.
+To open the Lab 15 notebook in Colab: go to <https://colab.research.google.com>, choose **File → Upload notebook**, select `notebooks/lab15_factorial_colab.ipynb` from the unzipped `veterinary-epidemiology-handbook-repo.zip`, then upload `data/calf_growth.csv` (also in the ZIP) when the first code cell asks for it.
 
 ## Licence
 
-Text, tables and figures: **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Anyone may copy, print, share, translate and adapt the handbook, including for teaching and training, provided the authors are credited and changes are indicated. Scripts in `assets/scripts/` and `supplementary/`: **MIT Licence**. See `LICENSE`.
+- Text, tables, datasets and original figures: **Creative Commons Attribution 4.0 International (CC BY 4.0)**, <https://creativecommons.org/licenses/by/4.0/>. See `LICENSE`.
+- Code in the ZIP's `scripts/` and `notebooks/` folders: **MIT Licence**. See `LICENSE-CODE`.
+- The licences do not cover the name or logo of Cholistan University of Veterinary and Animal Sciences, third-party trademarks and software named in the handbook, or the film used in Lab 16, which must be obtained legally.
 
-## Errata and contributions
+## How to cite
 
-Please report errors or suggestions through **Issues**, giving the lab, activity and table or figure number, the proposed change and a source where relevant. Translations and locally adapted worksheets are welcome; please state that they are adapted from this handbook.
+Abbas T, Rizwan MA. *Practical Handbook of Veterinary Epidemiology: A Hands-on Guide for Veterinary Students*. Version 1.0. Bahawalpur, Pakistan; 2026. Zenodo. https://doi.org/10.5281/zenodo.24833994
+
+GitHub also offers a ready-made citation from `CITATION.cff` under **Cite this repository**.
+
+## Use of AI tools
+
+Claude (Anthropic) was used to assist with editing, preparation of the figures and independent checking of the exercises and answers. The authors reviewed the content and are responsible for it.
